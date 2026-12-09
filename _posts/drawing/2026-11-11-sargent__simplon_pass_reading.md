@@ -15,7 +15,7 @@ pin_image: /assets/images/1911_sargent__simplon_pass_reading/1911_sargent__simpl
 <a id="tracing"></a>
 
 <iframe
-  src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/a78cf144e1bba8afd71c22d192a8601a/iframe"
+  src="https://www.youtube-nocookie.com/embed/_ZeDoU-p9Cg"
   style="border: none; display: block; width: 100%; max-width: 270px; margin: 1.5rem auto; aspect-ratio: 9/16;"
   allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
   allowfullscreen="true">

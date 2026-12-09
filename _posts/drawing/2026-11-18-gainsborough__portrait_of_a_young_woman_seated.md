@@ -15,7 +15,7 @@ pin_image: /assets/images/1760_gainsborough__portrait_of_a_young_woman_seated/17
 <a id="tracing"></a>
 
 <iframe
-  src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/ea3af8ef367f2c1b7e66a60fea8b2e0e/iframe"
+  src="https://www.youtube-nocookie.com/embed/J0AS6_oSW34"
   style="border: none; display: block; width: 100%; max-width: 270px; margin: 1.5rem auto; aspect-ratio: 9/16;"
   allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
   allowfullscreen="true">

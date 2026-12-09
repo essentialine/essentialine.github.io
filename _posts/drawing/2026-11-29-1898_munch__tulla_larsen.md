@@ -15,7 +15,7 @@ pin_image: /assets/images/1898_munch__tulla_larsen/1898_munch__tulla_larsen-pin.
 <a id="tracing"></a>
 
 <iframe
-  src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/dbbad92a1a5ada42e0c2c8d889973664/iframe"
+  src="https://www.youtube-nocookie.com/embed/g9R64L4drWk"
   style="border: none; display: block; width: 100%; max-width: 270px; margin: 1.5rem auto; aspect-ratio: 9/16;"
   allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
   allowfullscreen="true">

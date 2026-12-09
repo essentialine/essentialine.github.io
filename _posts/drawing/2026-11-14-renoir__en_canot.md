@@ -15,7 +15,7 @@ pin_image: /assets/images/1877_renoir__en_canot/1877_renoir__en_canot-pin.jpg
 <a id="tracing"></a>
 
 <iframe
-  src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/67fc3418b7c381ca2cd6e97adee1832a/iframe"
+  src="https://www.youtube-nocookie.com/embed/k04vuf0gC5o"
   style="border: none; display: block; width: 100%; max-width: 270px; margin: 1.5rem auto; aspect-ratio: 9/16;"
   allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
   allowfullscreen="true">

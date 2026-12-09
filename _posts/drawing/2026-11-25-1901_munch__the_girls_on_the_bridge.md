@@ -15,7 +15,7 @@ pin_image: /assets/images/1901_munch__the_girls_on_the_bridge/1901_munch__the_gi
 <a id="tracing"></a>
 
 <iframe
-  src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/ce6f75245bf066fceb738df5f25a4ed4/iframe"
+  src="https://www.youtube-nocookie.com/embed/n58qC40Yta4"
   style="border: none; display: block; width: 100%; max-width: 270px; margin: 1.5rem auto; aspect-ratio: 9/16;"
   allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
   allowfullscreen="true">

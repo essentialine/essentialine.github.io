@@ -15,7 +15,7 @@ pin_image: /assets/images/1860_valerio__portrait_of_a_young_woman/1860_valerio__
 <a id="tracing"></a>
 
 <iframe
-  src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/b924e8adabc325ac3194ba4542fbeed1/iframe"
+  src="https://www.youtube-nocookie.com/embed/Y9NPW3nkcXM"
   style="border: none; display: block; width: 100%; max-width: 270px; margin: 1.5rem auto; aspect-ratio: 9/16;"
   allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
   allowfullscreen="true">

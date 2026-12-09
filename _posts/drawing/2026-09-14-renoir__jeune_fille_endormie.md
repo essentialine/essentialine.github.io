@@ -17,7 +17,7 @@ tags:
 <small>[The tracing](#tracing) · [Auction](#auction) · [Background](#background)</small>
 
 <iframe
-  src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/f2dea49d3ee28323c9ccf34d02752a84/iframe"
+  src="https://www.youtube-nocookie.com/embed/Sb6yOQEQewg"
   style="border: none; display: block; width: 100%; max-width: 270px; margin: 1.5rem auto; aspect-ratio: 9/16;"
   allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
   allowfullscreen="true">

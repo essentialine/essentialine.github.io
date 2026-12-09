@@ -15,7 +15,7 @@ pin_image: /assets/images/1901_klimt__studie_fur_wollust_im_beethovenfries/1901_
 <a id="tracing"></a>
 
 <iframe
-  src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/1531c3be89587b93078f219e81a97ff1/iframe"
+  src="https://www.youtube-nocookie.com/embed/N_oxEAY8qys"
   style="border: none; display: block; width: 100%; margin: 1.5rem auto; aspect-ratio: 16/9;"
   allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
   allowfullscreen="true">

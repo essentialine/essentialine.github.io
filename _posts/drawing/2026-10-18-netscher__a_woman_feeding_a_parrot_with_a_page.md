@@ -15,7 +15,7 @@ pin_image: /assets/images/1666_netscher__a_woman_feeding_a_parrot_with_a_page/16
 <a id="tracing"></a>
 
 <iframe
-  src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/089a6232da507817c740bb9dee557c10/iframe"
+  src="https://www.youtube-nocookie.com/embed/Oy4DG7e2z8E"
   style="border: none; display: block; width: 100%; max-width: 270px; margin: 1.5rem auto; aspect-ratio: 9/16;"
   allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
   allowfullscreen="true">

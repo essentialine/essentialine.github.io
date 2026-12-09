@@ -15,7 +15,7 @@ pin_image: /assets/images/1902_klimt__portrait_of_emilie_louise_floge/1902_klimt
 <a id="tracing"></a>
 
 <iframe
-  src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/d889748e2f677611e4638f047b5f8f2f/iframe"
+  src="https://www.youtube-nocookie.com/embed/5oZ8VfjcCEM"
   style="border: none; display: block; width: 100%; max-width: 270px; margin: 1.5rem auto; aspect-ratio: 9/16;"
   allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
   allowfullscreen="true">

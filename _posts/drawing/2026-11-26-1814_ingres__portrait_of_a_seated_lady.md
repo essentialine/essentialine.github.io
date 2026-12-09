@@ -15,7 +15,7 @@ pin_image: /assets/images/1814_ingres__portrait_of_a_seated_lady/1814_ingres__po
 <a id="tracing"></a>
 
 <iframe
-  src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/91a006c9c0d1e9caead9504b5f0447fe/iframe"
+  src="https://www.youtube-nocookie.com/embed/lhkyfJRPw2E"
   style="border: none; display: block; width: 100%; max-width: 270px; margin: 1.5rem auto; aspect-ratio: 9/16;"
   allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
   allowfullscreen="true">

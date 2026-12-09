@@ -13,7 +13,7 @@ pin_image: /assets/images/1845_ingres__etude_pour_la_comtesse_d_haussonville_gra
 <a id="tracing"></a>
 
 <iframe
-  src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/4bce2489b5cff6c1b0e5ca056e1347aa/iframe"
+  src="https://www.youtube-nocookie.com/embed/fpiGAP3pUg4"
   style="border: none; display: block; width: 100%; max-width: 270px; margin: 1.5rem auto; aspect-ratio: 9/16;"
   allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
   allowfullscreen="true">

@@ -19,7 +19,7 @@ pin_image: /assets/images/1883_sargent__violet_sargent/1883_sargent__violet_sarg
 <a id="tracing"></a>
 
 <iframe
-  src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/05e039d872afbca69cec1be2e6b7b37f/iframe"
+  src="https://www.youtube-nocookie.com/embed/G2dEpH8Yk_o"
   style="border: none; display: block; width: 100%; max-width: 270px; margin: 1.5rem auto; aspect-ratio: 9/16;"
   allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
   allowfullscreen="true">

@@ -15,7 +15,7 @@ pin_image: /assets/images/1911_schiele__bildnis_gerti_schiele/1911_schiele__bild
 <a id="tracing"></a>
 
 <iframe
-  src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/48584d6e78aaca3a56e6c2a9b64b8e11/iframe"
+  src="https://www.youtube-nocookie.com/embed/8gLkTvVMsX8"
   style="border: none; display: block; width: 100%; max-width: 270px; margin: 1.5rem auto; aspect-ratio: 9/16;"
   allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
   allowfullscreen="true">

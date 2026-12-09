@@ -15,7 +15,7 @@ pin_image: /assets/images/1903_munch__brosjen_eva_mudocci/1903_munch__brosjen_ev
 <a id="tracing"></a>
 
 <iframe
-  src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/6ebb04168b1aeee117b5b4b5c9109993/iframe"
+  src="https://www.youtube-nocookie.com/embed/76HCt14qer4"
   style="border: none; display: block; width: 100%; max-width: 270px; margin: 1.5rem auto; aspect-ratio: 9/16;"
   allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
   allowfullscreen="true">

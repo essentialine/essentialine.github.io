@@ -15,7 +15,7 @@ pin_image: /assets/images/1915_schiele__edith_schiele_in_gestreiftem_kleid_sitze
 <a id="tracing"></a>
 
 <iframe
-  src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/65d262d6385d4f98ce0ff5e5d3f377a8/iframe"
+  src="https://www.youtube-nocookie.com/embed/1uyDwcU7XsY"
   style="border: none; display: block; width: 100%; max-width: 270px; margin: 1.5rem auto; aspect-ratio: 9/16;"
   allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
   allowfullscreen="true">

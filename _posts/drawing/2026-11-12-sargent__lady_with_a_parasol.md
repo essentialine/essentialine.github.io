@@ -15,7 +15,7 @@ pin_image: /assets/images/1900_sargent__lady_with_a_parasol/1900_sargent__lady_w
 <a id="tracing"></a>
 
 <iframe
-  src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/a9e241a22339b87fb77b847eeacf8bd3/iframe"
+  src="https://www.youtube-nocookie.com/embed/CM5cMcgp3mc"
   style="border: none; display: block; width: 100%; max-width: 270px; margin: 1.5rem auto; aspect-ratio: 9/16;"
   allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
   allowfullscreen="true">

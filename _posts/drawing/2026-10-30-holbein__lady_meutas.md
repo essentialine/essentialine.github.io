@@ -15,7 +15,7 @@ pin_image: /assets/images/1536_holbein__lady_meutas/1536_holbein__lady_meutas-pi
 <a id="tracing"></a>
 
 <iframe
-  src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/9a77f27ba508723c1991f5dc5851ac4b/iframe"
+  src="https://www.youtube-nocookie.com/embed/ZFUX51JE35g"
   style="border: none; display: block; width: 100%; max-width: 270px; margin: 1.5rem auto; aspect-ratio: 9/16;"
   allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
   allowfullscreen="true">

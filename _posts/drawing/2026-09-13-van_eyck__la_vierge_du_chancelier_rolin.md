@@ -20,7 +20,7 @@ pin_image: /assets/images/1435_van_eyck__la_vierge_du_chancelier_rolin/1435_van_
 <a id="tracing"></a>
 
 <iframe
-  src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/da4c9ba6d0a184f8d56c68916005e659/iframe"
+  src="https://www.youtube-nocookie.com/embed/LftS5a4X5Wk"
   style="border: none; display: block; width: 100%; max-width: 300px; margin: 1.5rem auto; aspect-ratio: 1080/1188;"
   allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
   allowfullscreen="true">

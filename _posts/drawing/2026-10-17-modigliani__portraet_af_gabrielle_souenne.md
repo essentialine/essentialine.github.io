@@ -15,7 +15,7 @@ pin_image: /assets/images/1916_modigliani__portraet_af_gabrielle_souenne/1916_mo
 <a id="tracing"></a>
 
 <iframe
-  src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/3e5e07de148a0bb93220b1be4663a670/iframe"
+  src="https://www.youtube-nocookie.com/embed/oVP_YBBuwuo"
   style="border: none; display: block; width: 100%; max-width: 270px; margin: 1.5rem auto; aspect-ratio: 9/16;"
   allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
   allowfullscreen="true">

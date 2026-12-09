@@ -15,7 +15,7 @@ pin_image: /assets/images/1884_munch__inger_in_black/1884_munch__inger_in_black-
 <a id="tracing"></a>
 
 <iframe
-  src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/e7166867c35bad0cd005e1b76e2a7a46/iframe"
+  src="https://www.youtube-nocookie.com/embed/gl1_okavgf4"
   style="border: none; display: block; width: 100%; max-width: 270px; margin: 1.5rem auto; aspect-ratio: 9/16;"
   allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
   allowfullscreen="true">

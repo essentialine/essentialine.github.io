@@ -15,7 +15,7 @@ pin_image: /assets/images/1907_vallotton__le_chapeau_violet/1907_vallotton__le_c
 <a id="tracing"></a>
 
 <iframe
-  src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/fcd675a9047f728d32401686c1aff4b8/iframe"
+  src="https://www.youtube-nocookie.com/embed/5Z78BJp9fKM"
   style="border: none; display: block; width: 100%; max-width: 270px; margin: 1.5rem auto; aspect-ratio: 9/16;"
   allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
   allowfullscreen="true">

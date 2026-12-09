@@ -13,7 +13,7 @@ pin_image: /assets/images/1906_rousseau__portrait_de_monsieur_x/1906_rousseau__p
 <a id="tracing"></a>
 
 <iframe
-  src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/fdedd484679c93379cda641141d01ded/iframe"
+  src="https://www.youtube-nocookie.com/embed/blna62GX_wk"
   style="border: none; display: block; width: 100%; max-width: 270px; margin: 1.5rem auto; aspect-ratio: 9/16;"
   allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
   allowfullscreen="true">

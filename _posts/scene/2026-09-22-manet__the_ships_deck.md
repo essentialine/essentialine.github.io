@@ -19,7 +19,7 @@ pin_image: /assets/images/1860_manet__the_ships_deck/1860_manet__the_ships_deck-
 <small>[The tracing](#tracing) · [Auction](#auction) · [Background](#background)</small>
 
 <iframe
-  src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/018c42c11c7c919fbcc2b0bc5acfafef/iframe"
+  src="https://www.youtube-nocookie.com/embed/Sg-k7gEFUak"
   style="border: none; display: block; width: 100%; max-width: 270px; margin: 1.5rem auto; aspect-ratio: 9/16;"
   allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
   allowfullscreen="true">

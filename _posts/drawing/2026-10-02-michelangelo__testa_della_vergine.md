@@ -20,7 +20,7 @@ pin_image: /assets/images/1540_michelangelo__testa_della_vergine/1540_michelange
 <a id="tracing"></a>
 
 <iframe
-  src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/1d2f4c7f85762413a5b2b4ca0a418696/iframe"
+  src="https://www.youtube-nocookie.com/embed/c5HxZqBNUyM"
   style="border: none; display: block; width: 100%; max-width: 270px; margin: 1.5rem auto; aspect-ratio: 9/16;"
   allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
   allowfullscreen="true">

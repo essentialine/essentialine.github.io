@@ -15,7 +15,7 @@ pin_image: /assets/images/1895_beardsley__isolde/1895_beardsley__isolde-pin.jpg
 <a id="tracing"></a>
 
 <iframe
-  src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/11edb3a7c89adce34c60870ad33c001b/iframe"
+  src="https://www.youtube-nocookie.com/embed/2u87OL35S1M"
   style="border: none; display: block; width: 100%; max-width: 270px; margin: 1.5rem auto; aspect-ratio: 9/16;"
   allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
   allowfullscreen="true">

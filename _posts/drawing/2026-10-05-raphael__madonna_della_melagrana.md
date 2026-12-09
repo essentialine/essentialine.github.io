@@ -13,7 +13,7 @@ pin_image: /assets/images/1504_raphael__madonna_della_melagrana/1504_raphael__ma
 <a id="tracing"></a>
 
 <iframe
-  src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/7d8306123c6427e52e1eefffbf3d4da1/iframe"
+  src="https://www.youtube-nocookie.com/embed/jGcrzUNsbcM"
   style="border: none; display: block; width: 100%; max-width: 270px; margin: 1.5rem auto; aspect-ratio: 9/16;"
   allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
   allowfullscreen="true">

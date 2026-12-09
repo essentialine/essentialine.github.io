@@ -15,7 +15,7 @@ pin_image: /assets/images/1898_klimt__sonja_knips/1898_klimt__sonja_knips-pin.jp
 <a id="tracing"></a>
 
 <iframe
-  src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/dcd9a8625f1b3f66a924e8f17b5dd788/iframe"
+  src="https://www.youtube-nocookie.com/embed/y6ImQKvqXpw"
   style="border: none; display: block; width: 100%; max-width: 270px; margin: 1.5rem auto; aspect-ratio: 9/16;"
   allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
   allowfullscreen="true">

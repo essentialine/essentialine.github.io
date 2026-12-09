@@ -15,7 +15,7 @@ pin_image: /assets/images/1903_klimt__hermine_gallia/1903_klimt__hermine_gallia-
 <a id="tracing"></a>
 
 <iframe
-  src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/c60b1efc94bede7351c45050f57d716b/iframe"
+  src="https://www.youtube-nocookie.com/embed/16e5oYvNl8E"
   style="border: none; display: block; width: 100%; max-width: 270px; margin: 1.5rem auto; aspect-ratio: 9/16;"
   allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
   allowfullscreen="true">

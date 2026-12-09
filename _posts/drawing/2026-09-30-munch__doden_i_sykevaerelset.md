@@ -21,7 +21,7 @@ pin_image: /assets/images/1893_munch__doden_i_sykevaerelset/1893_munch__doden_i_
 <a id="tracing"></a>
 
 <iframe
-  src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/9ee0a11fd8bd584d1fec1bb25ce3a169/iframe"
+  src="https://www.youtube-nocookie.com/embed/VuxSrXqVGX0"
   style="border: none; display: block; width: 100%; max-width: 270px; margin: 1.5rem auto; aspect-ratio: 9/16;"
   allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
   allowfullscreen="true">

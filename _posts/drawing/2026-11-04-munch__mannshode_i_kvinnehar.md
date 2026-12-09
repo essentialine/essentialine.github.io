@@ -15,7 +15,7 @@ pin_image: /assets/images/1896_munch__mannshode_i_kvinnehar/1896_munch__mannshod
 <a id="tracing"></a>
 
 <iframe
-  src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/b3bf6220eafa6782f9aa56764897b5f6/iframe"
+  src="https://www.youtube-nocookie.com/embed/Cm0UrFkAA24"
   style="border: none; display: block; width: 100%; max-width: 270px; margin: 1.5rem auto; aspect-ratio: 9/16;"
   allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
   allowfullscreen="true">

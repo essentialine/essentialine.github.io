@@ -20,7 +20,7 @@ pin_image: /assets/images/1890_klimt__zwei_madchen_mit_oleander/1890_klimt__zwei
 <a id="tracing"></a>
 
 <iframe
-  src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/af760a7857a940f30410fd973003bc44/iframe"
+  src="https://www.youtube-nocookie.com/embed/tjhz74aGnDE"
   style="border: none; width: 100%; aspect-ratio: 16/9;"
   allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
   allowfullscreen="true">

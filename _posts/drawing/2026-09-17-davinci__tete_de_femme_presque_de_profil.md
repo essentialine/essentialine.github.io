@@ -15,7 +15,7 @@ tags:
 *Left: my tracing, Thursday 17 September. Right: Leonardo da Vinci,* Tête de femme presque de profil et croquis d'homme *(Head of a Woman Almost in Profile, and Sketch of a Man), c. 1488/1490 — metalpoint (silverpoint) on light gray prepared paper with white heightening, 17.9 × 16.8 cm, [Musée du Louvre](https://collections.louvre.fr/en/ark:/53355/cl020003165) (INV 2376, Recto). Public domain (Leonardo d. 1519).*
 
 <iframe
-  src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/0824a1bb4022399285c68a3eb8a682fd/iframe"
+  src="https://www.youtube-nocookie.com/embed/7J2QVXWDcYc"
   style="border: none; display: block; width: 100%; max-width: 270px; margin: 1.5rem auto; aspect-ratio: 9/16;"
   allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
   allowfullscreen="true">

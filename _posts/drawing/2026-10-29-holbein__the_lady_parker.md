@@ -15,7 +15,7 @@ pin_image: /assets/images/1540_holbein__the_lady_parker/1540_holbein__the_lady_p
 <a id="tracing"></a>
 
 <iframe
-  src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/a9899636a3f3119c4cbd99fd4bb3392a/iframe"
+  src="https://www.youtube-nocookie.com/embed/2ezEOV84o1U"
   style="border: none; display: block; width: 100%; max-width: 270px; margin: 1.5rem auto; aspect-ratio: 9/16;"
   allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
   allowfullscreen="true">

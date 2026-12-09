@@ -19,7 +19,7 @@ pin_image: /assets/images/1920_mucha__fate/1920_mucha__fate-tracing.png
 <small>[The tracing](#tracing) · [Auction](#auction) · [Background](#background)</small>
 
 <iframe
-  src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/99fb6500efb475246a70dc7787670d60/iframe"
+  src="https://www.youtube-nocookie.com/embed/f_GtY0GeJyQ"
   style="border: none; display: block; width: 100%; margin: 1.5rem auto; aspect-ratio: 16/9;"
   allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
   allowfullscreen="true">

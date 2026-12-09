@@ -15,7 +15,7 @@ pin_image: /assets/images/1635_vaillant__portrait_of_a_young_woman/1635_vaillant
 <a id="tracing"></a>
 
 <iframe
-  src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/d4f1e9b09085c28b780742c3ee362f85/iframe"
+  src="https://www.youtube-nocookie.com/embed/lQ4mPIU3bcA"
   style="border: none; display: block; width: 100%; max-width: 270px; margin: 1.5rem auto; aspect-ratio: 9/16;"
   allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
   allowfullscreen="true">

@@ -15,7 +15,7 @@ pin_image: /assets/images/1917_schiele__portrait_of_edith_schiele/1917_schiele__
 <a id="tracing"></a>
 
 <iframe
-  src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/a2af68bbcffc7fba022252a1c470b5ca/iframe"
+  src="https://www.youtube-nocookie.com/embed/BHQopB7O9zc"
   style="border: none; display: block; width: 100%; max-width: 270px; margin: 1.5rem auto; aspect-ratio: 9/16;"
   allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
   allowfullscreen="true">

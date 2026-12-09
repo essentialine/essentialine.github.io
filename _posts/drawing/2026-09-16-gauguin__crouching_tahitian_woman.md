@@ -15,7 +15,7 @@ tags:
 *Left: my tracing, Wednesday 16 September. Right: Paul Gauguin,* Crouching Tahitian Woman *(related to the painting* Nafea faa ipoipo *[When Will You Marry?]), 1891/93 — pastel over charcoal, squared in black chalk, on wove paper, 55.5 × 48 cm, [Art Institute of Chicago](https://api.artic.edu/api/v1/artworks/51374) (acc. 1944.578r). Public domain (Gauguin d. 1903).*
 
 <iframe
-  src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/8402f0d0e729524a0d2a6fb6405cd234/iframe"
+  src="https://www.youtube-nocookie.com/embed/YkqYhGtsYws"
   style="border: none; display: block; width: 100%; max-width: 270px; margin: 1.5rem auto; aspect-ratio: 9/16;"
   allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
   allowfullscreen="true">

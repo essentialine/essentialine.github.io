@@ -15,7 +15,7 @@ pin_image: /assets/images/1915_klimt__seated_woman/1915_klimt__seated_woman-trac
 *Left: my tracing, Sunday 20 September. Right: Gustav Klimt,* Sitzend nach rechts, Halbbild (Seated Woman) *, c. 1915 — pencil and colored pencil on paper, 19 3/4 × 12 7/8" (50.1 × 32.7 cm), [Museum of Modern Art](https://www.moma.org/collection/works/32991), New York — Gift of J.B. Neumann, 1964 (accession 3.1964). Public domain (Klimt d. 1918). Photo: MoMA's own collection image, converted to grayscale with the paper tone flattened and contrast raised so the very faint pencil reads.*
 
 <iframe
-  src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/1425477e0b7459bf2f5bcd2aa820c30e/iframe"
+  src="https://www.youtube-nocookie.com/embed/wihXNXTbZQI"
   style="border: none; display: block; width: 100%; max-width: 270px; margin: 1.5rem auto; aspect-ratio: 9/16;"
   allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
   allowfullscreen="true">

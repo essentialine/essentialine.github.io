@@ -13,7 +13,7 @@ pin_image: /assets/images/1906_rodin__hanako/1906_rodin__hanako-tracing-flat.png
 <a id="tracing"></a>
 
 <iframe
-  src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/1309c41548c9f36aee22dd37c1362c71/iframe"
+  src="https://www.youtube-nocookie.com/embed/9VLE1_EC3eE"
   style="border: none; display: block; width: 100%; max-width: 270px; margin: 1.5rem auto; aspect-ratio: 9/16;"
   allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
   allowfullscreen="true">

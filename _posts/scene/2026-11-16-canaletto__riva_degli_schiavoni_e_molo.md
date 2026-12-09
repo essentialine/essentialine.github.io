@@ -15,7 +15,7 @@ pin_image: /assets/images/1726_canaletto__riva_degli_schiavoni_e_molo/1726_canal
 <a id="tracing"></a>
 
 <iframe
-  src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/7c554b50c262a2b707e3d1ca11a20fbc/iframe"
+  src="https://www.youtube-nocookie.com/embed/yxSJUS1cxTA"
   style="border: none; display: block; width: 100%; margin: 1.5rem auto; aspect-ratio: 16/9;"
   allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
   allowfullscreen="true">

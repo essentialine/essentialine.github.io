@@ -13,7 +13,7 @@ pin_image: /assets/images/1883_sargent__madame_gautreau_drinking_a_toast/1883_sa
 <a id="tracing"></a>
 
 <iframe
-  src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/084ecdf61077bbf49e855ece45cbca4a/iframe"
+  src="https://www.youtube-nocookie.com/embed/y6k9OtPCBZc"
   style="border: none; display: block; width: 100%; margin: 1.5rem auto; aspect-ratio: 16/9;"
   allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
   allowfullscreen="true">

@@ -15,7 +15,7 @@ pin_image: /assets/images/1895_cassatt__young_woman_with_auburn_hair_in/1895_cas
 <a id="tracing"></a>
 
 <iframe
-  src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/85361089da17768744ef019e63795277/iframe"
+  src="https://www.youtube-nocookie.com/embed/vz9yQwpjfXc"
   style="border: none; display: block; width: 100%; max-width: 270px; margin: 1.5rem auto; aspect-ratio: 9/16;"
   allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
   allowfullscreen="true">

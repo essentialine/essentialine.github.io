@@ -15,7 +15,7 @@ pin_image: /assets/images/1912_schiele__selbstbildnis_mit_lampionfruchten/1912_s
 <a id="tracing"></a>
 
 <iframe
-  src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/6ab3fd82e4ef1b17561c71d017c73533/iframe"
+  src="https://www.youtube-nocookie.com/embed/iUx7-rMBdk8"
   style="border: none; display: block; width: 100%; margin: 1.5rem auto; aspect-ratio: 16/9;"
   allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
   allowfullscreen="true">

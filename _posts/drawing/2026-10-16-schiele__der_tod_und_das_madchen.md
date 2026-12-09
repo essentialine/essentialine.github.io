@@ -15,7 +15,7 @@ pin_image: /assets/images/1915_schiele__der_tod_und_das_madchen/1915_schiele__de
 <a id="tracing"></a>
 
 <iframe
-  src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/c2649d388cd05f7177cf6f626311b8a4/iframe"
+  src="https://www.youtube-nocookie.com/embed/s02qd8LayZ0"
   style="border: none; display: block; width: 100%; margin: 1.5rem auto; aspect-ratio: 16/9;"
   allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
   allowfullscreen="true">

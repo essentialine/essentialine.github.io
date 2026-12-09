@@ -15,7 +15,7 @@ pin_image: /assets/images/1791_kauffmann__portrait_of_emma_hamilton/1791_kauffma
 <a id="tracing"></a>
 
 <iframe
-  src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/e63b541931f924e8b14a92d9131e0553/iframe"
+  src="https://www.youtube-nocookie.com/embed/ClvF8BcJwQE"
   style="border: none; display: block; width: 100%; max-width: 270px; margin: 1.5rem auto; aspect-ratio: 9/16;"
   allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
   allowfullscreen="true">

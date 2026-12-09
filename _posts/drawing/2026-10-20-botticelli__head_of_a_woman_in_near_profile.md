@@ -17,7 +17,7 @@ pin_image: /assets/images/1468_botticelli__head_of_a_woman_in_near_profile/1468_
 <div style="display: flex; gap: 14px; justify-content: center; max-width: 560px; margin: 1.5rem auto;">
   <figure style="flex: 1; max-width: 270px; margin: 0;">
     <iframe
-      src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/362ff568fe4538de4105ffe8ee1dd2a9/iframe"
+      src="https://www.youtube-nocookie.com/embed/VXe-JLnRPZ8"
       style="border: none; display: block; width: 100%; aspect-ratio: 9/16;"
       allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
       allowfullscreen="true">
@@ -26,7 +26,7 @@ pin_image: /assets/images/1468_botticelli__head_of_a_woman_in_near_profile/1468_
   </figure>
   <figure style="flex: 1; max-width: 270px; margin: 0;">
     <iframe
-      src="https://customer-6u3hxzse1npi8qpz.cloudflarestream.com/a5f191f55faf2c7fe3ecdcc168e8902c/iframe"
+      src="https://www.youtube-nocookie.com/embed/6nhQ4kVDlpY"
       style="border: none; display: block; width: 100%; aspect-ratio: 9/16;"
       allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
       allowfullscreen="true">
