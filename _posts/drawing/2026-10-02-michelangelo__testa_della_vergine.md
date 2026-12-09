@@ -9,7 +9,7 @@ tags:
   - "portrait"
   - "line"
   - "video"
-pin_image: /assets/images/1540_michelangelo__testa_della_vergine/1540_michelangelo__testa_della_vergine-tracing-flat.png
+pin_image: /assets/images/1540_michelangelo__testa_della_vergine/1540_michelangelo__testa_della_vergine-pin.jpg
 ---
 
 ![My tracing beside Michelangelo's Testa della Vergine](/assets/images/1540_michelangelo__testa_della_vergine/1540_michelangelo__testa_della_vergine-diptych.png)
