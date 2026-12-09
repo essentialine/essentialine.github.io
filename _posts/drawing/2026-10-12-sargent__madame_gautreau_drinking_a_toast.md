@@ -4,7 +4,7 @@ date: "2026-10-12"
 categories: ["drawing"]
 tags: ["sargent", "madame-x", "gautreau", "american", "portrait", "profile", "oil", "brush-pen"]
 permalink: /drawing/sargent__madame_gautreau_drinking_a_toast/
-pin_image: /assets/images/1883_sargent__madame_gautreau_drinking_a_toast/1883_sargent__madame_gautreau_drinking_a_toast-tracing-flat.png
+pin_image: /assets/images/1883_sargent__madame_gautreau_drinking_a_toast/1883_sargent__madame_gautreau_drinking_a_toast-pin.jpg
 ---
 
 ![My tracing beside Sargent's Madame Gautreau Drinking a Toast]({{ site.baseurl }}/assets/images/1883_sargent__madame_gautreau_drinking_a_toast/1883_sargent__madame_gautreau_drinking_a_toast-diptych.png)
